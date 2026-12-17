@@ -1,4 +1,4 @@
-# Backend Vintage Cafe
+# Deploy-Tugas-Pak-Haeruddin — Backend Vintage Cafe
 
 Express 5 + Apollo Server + Sequelize/MySQL backend. Vercel detects `src/app.js` as the Express entrypoint; it exports the Express app directly. `src/server.js` is only for local development.
 
